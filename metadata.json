@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Campaign Manager",
+  "description": "Dashboard for importing contacts, creating WhatsApp campaigns, and managing automated messaging with compliance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
